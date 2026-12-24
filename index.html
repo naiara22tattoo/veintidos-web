@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veintidós Tattoo Studio · Tatuajes en Elche</title>
+<meta name="description" content="Estudio de tatuaje en Elche (Alicante). Fine line, realismo y black & grey con diseño propio. Consulta previa y cita por WhatsApp.">
+<meta property="og:title" content="Veintidós Tattoo Studio · Tatuajes en Elche">
+<meta property="og:description" content="Fine line, realismo y black & grey con diseño propio. Pide tu cita por WhatsApp.">
+<meta property="og:image" content="img/ganesha.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F8F6F2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TattooParlor",
+  "name": "Veintidós Tattoo Studio",
+  "image": "img/ganesha.jpg",
+  "telephone": "+34628593594",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Ramón Vicente Serrano 5",
+    "addressLocality": "Elche",
+    "addressRegion": "Alicante",
+    "addressCountry": "ES"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "13:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "17:00", "closes": "20:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "13:30"}
+  ],
+  "sameAs": ["https://www.instagram.com/veintidos.tattoostudio", "https://www.instagram.com/naiaramartinez.tattoo"]
+}
+</script>
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/dm-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/dm-sans-latin-600-normal.woff2) format('woff2')}
+:root{
+  --bg:#F8F6F2; --paper:#fff; --pale:#E8EEE5; --sage:#A8B89A; --green:#7A9170; --ink:#1A1A18; --muted:#5d625a;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#141412; --paper:#1c1c19; --pale:#22271f; --sage:#8da07f; --green:#a8b89a; --ink:#f3f0ea; --muted:#a9aea3; }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.02em;text-decoration:none}
+.logo span{font-size:.62em;font-weight:500;color:var(--green);margin-left:2px;letter-spacing:.03em}
+@media(max-width:420px){.logo{font-size:22px}}
+.nav nav{display:flex;gap:26px;align-items:center}
+.nav nav a{font-size:14px;text-decoration:none;color:var(--muted);letter-spacing:.04em}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);padding:13px 24px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans);transition:transform .15s,opacity .15s}
+.btn:hover{transform:translateY(-1px);opacity:.9}
+.btn.sage{background:var(--sage);color:#1A1A18}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 30%,transparent)}
+.nav .btn{padding:9px 18px;font-size:14px}
+.nav nav a.btn,.nav nav a.btn:hover{color:var(--bg)}
+@media(max-width:720px){.nav nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:72px}
+.eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--green);font-weight:500}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(46px,7vw,88px);line-height:.98;margin:14px 0 20px;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--green)}
+.lead{font-size:19px;color:var(--muted);max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:14px;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:#b8b8b0}
+.dot.open{background:#4f9a5a;box-shadow:0 0 0 4px color-mix(in srgb,#4f9a5a 25%,transparent)}
+.hero-img{position:relative}
+.hero-img img{border-radius:220px 220px 18px 18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-img::after{content:"";position:absolute;inset:auto -14px -14px auto;width:60%;height:60%;background:var(--pale);border-radius:18px;z-index:-1}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:32px;padding-top:28px;padding-bottom:48px}.hero-img{order:-1;max-width:340px}}
+
+/* sections */
+section{padding:72px 0}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.6vw,54px);line-height:1.05;margin:10px 0 14px}
+.sub{color:var(--muted);max-width:36em}
+
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.card{position:relative;border-radius:16px;overflow:hidden;background:var(--pale);aspect-ratio:2/3}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.tag{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,#141412 72%,transparent);color:#fff;font-size:12.5px;padding:5px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+.more{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:15px}
+
+/* about */
+.about{background:var(--pale)}
+.about-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%}
+.about p{margin-top:14px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{border:1px solid color-mix(in srgb,var(--green) 70%,transparent);color:var(--ink);padding:7px 16px;border-radius:999px;font-size:14px}
+@media(max-width:820px){.about-in{grid-template-columns:1fr;gap:28px}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.step{background:var(--paper);border-radius:16px;padding:26px;border:1px solid color-mix(in srgb,var(--ink) 8%,transparent)}
+.step b{font-family:var(--serif);font-size:44px;color:var(--sage);font-weight:500;line-height:1}
+.step h3{font-size:18px;margin:10px 0 6px;font-weight:600}
+.step p{font-size:15.5px;color:var(--muted)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* carta verde */
+.carta{background:var(--pale);border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.carta .sobre{width:112px;height:auto;margin-bottom:18px}
+.verso{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,3vw,30px);line-height:1.15;color:var(--green);margin:0 0 14px}
+.seasons{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.carta form{background:var(--paper)}
+.carta h3{font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.1}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--muted)}
+.check input{width:20px;height:20px;margin-top:2px;flex-shrink:0;accent-color:var(--green)}
+.three{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px}
+@media(max-width:900px){.carta{grid-template-columns:1fr;padding:28px;gap:28px}.three{grid-template-columns:1fr}}
+
+/* libro */
+.libro{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent);padding-top:48px}
+.libro img{width:100%;border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.libro h2{margin-bottom:10px}
+.libro .btn{margin-top:22px}
+@media(max-width:820px){.libro{grid-template-columns:1fr;gap:26px}}
+
+/* calculadora */
+.calc{display:flex;align-items:center;justify-content:space-between;gap:32px;background:var(--pale);border-radius:22px;padding:40px}
+.calc h2{margin-bottom:10px}
+.calc .btn{flex-shrink:0}
+@media(max-width:760px){.calc{flex-direction:column;align-items:flex-start;padding:28px}}
+
+/* form */
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+form{background:var(--paper);border-radius:20px;padding:30px;border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);display:grid;gap:18px}
+label{font-size:14px;font-weight:500;display:grid;gap:7px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);outline-offset:1px}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fine{font-size:13.5px;color:var(--muted)}
+@media(max-width:860px){.book{grid-template-columns:1fr;gap:28px}.two{grid-template-columns:1fr}}
+
+/* info */
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.info div{padding:24px;border-radius:16px;background:var(--paper);border:1px solid color-mix(in srgb,var(--ink) 8%,transparent)}
+.info h3{font-family:var(--serif);font-size:26px;font-weight:500;margin-bottom:8px}
+.info p,.info td{font-size:15.5px;color:var(--muted)}
+.info table{border-collapse:collapse;width:100%}
+.info td{padding:2px 0}.info td:last-child{text-align:right;color:var(--ink)}
+.info a{color:var(--green);font-weight:500}
+@media(max-width:860px){.info{grid-template-columns:1fr}}
+
+footer{padding:34px 0 44px;text-align:center;font-size:14px;color:var(--muted);border-top:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+footer .logo{display:block;margin-bottom:6px;color:var(--ink)}
+
+.wa-fab{position:fixed;right:16px;bottom:16px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa-fab svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">veintidós <span>Tattoo Studio</span></a>
+    <nav>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#artista">La artista</a>
+      <a href="#carta">La Carta Verde</a>
+      <a href="#presupuesto">Presupuesto</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn" href="#cita">Pedir cita</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">Tattoo studio · Elche</p>
+      <h1>Tatuajes con <em>historia</em>, hechos a tu medida.</h1>
+      <p class="lead">Fine line, realismo y black &amp; grey con diseño propio. Primero hablamos tu idea con calma y después la tatuamos.</p>
+      <div class="cta">
+        <a class="btn" href="#cita">Pedir cita</a>
+        <a class="btn ghost" href="https://wa.me/34628593594" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+      <p class="status"><span class="dot" id="dot"></span><span id="statusText">Solo con cita previa</span></p>
+    </div>
+    <div class="hero-img">
+      <img src="img/ganesha.jpg" alt="Tatuaje black and grey de Ganesha con una flor de loto en el brazo" fetchpriority="high">
+    </div>
+  </div>
+
+  <section id="trabajos" style="padding-top:24px">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Algunos trabajos</h2>
+      <p class="sub">Cada pieza se dibuja para la persona que la lleva. Aquí tienes una muestra reciente.</p>
+      <div class="grid">
+        <figure class="card"><img loading="lazy" src="img/rostro-mariposa.jpg" alt="Rostro con grietas y mariposa, realismo black and grey"><span class="tag">Realismo</span></figure>
+        <figure class="card"><img loading="lazy" src="img/leopardo.jpg" alt="Leopardo con peonías en el brazo, black and grey"><span class="tag">Floral · animal</span></figure>
+        <figure class="card"><img loading="lazy" src="img/edward.jpg" alt="Retrato de personaje de cine con escena de jardín en la pierna"><span class="tag">Realismo</span></figure>
+        <figure class="card"><img loading="lazy" src="img/joker.jpg" alt="Retrato de personaje de cómic en el antebrazo, black and grey"><span class="tag">Black &amp; grey</span></figure>
+      </div>
+      <div class="more">Más en Instagram: <a href="https://www.instagram.com/veintidos.tattoostudio" target="_blank" rel="noopener"><b>@veintidos.tattoostudio</b></a> · <a href="https://www.instagram.com/naiaramartinez.tattoo" target="_blank" rel="noopener"><b>@naiaramartinez.tattoo</b></a></div>
+    </div>
+  </section>
+
+  <section id="artista" class="about">
+    <div class="wrap about-in">
+      <img loading="lazy" src="img/naiara.jpg" alt="Naiara, tatuadora y dueña de Veintidós Tattoo Studio">
+      <div>
+        <p class="eyebrow">La artista</p>
+        <h2>Hola, soy Naiara</h2>
+        <p>Tatuadora y dueña de Veintidós. Me gusta que cada cliente salga con algo que sea suyo de verdad, así que antes de coger la máquina hablamos de tu idea, la zona y el tamaño sin prisas.</p>
+        <p>Trabajo fine line, realismo y black &amp; grey, y hago retoques de tatuajes que ya tengas.</p>
+        <div class="chips"><span class="chip">Fine line</span><span class="chip">Realismo</span><span class="chip">Black &amp; grey</span><span class="chip">Floral</span><span class="chip">Diseño a medida</span><span class="chip">Retoques</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Cómo funciona</p>
+      <h2>De la idea a la piel, en tres pasos</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Cuéntame tu idea</h3><p>Estilo, zona y tamaño aproximado. Si tienes referencias, me las mandas por WhatsApp.</p></div>
+        <div class="step"><b>2</b><h3>Consulta previa</h3><p>Hablamos el diseño, el presupuesto y la fecha, sin compromiso y sin prisas.</p></div>
+        <div class="step"><b>3</b><h3>Sesión</h3><p>Te tatúo en el estudio y te explico los cuidados para que cicatrice perfecto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="carta" style="padding-top:0">
+    <div class="wrap">
+      <div class="carta">
+        <div>
+          <svg class="sobre" viewBox="0 0 120 84" role="img" aria-label="Sobre con un sello verde con una hoja">
+            <rect x="2" y="6" width="116" height="74" rx="6" fill="var(--paper)" stroke="var(--green)" stroke-width="2"/>
+            <path d="M3 9 L60 52 L117 9" fill="none" stroke="var(--green)" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="60" cy="52" r="14" fill="var(--sage)"/>
+            <path d="M52.5 58 C51 47 59 41.5 69 42 C69.5 52 63 58 52.5 58 Z" fill="#1A1A18" fill-opacity=".78"/>
+            <path d="M53.5 57 L65 45.5" stroke="var(--sage)" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <p class="eyebrow">Suscripción gratuita, de momento</p>
+          <h2>La Carta Verde</h2>
+          <p class="verso">Cuatro veces al año, algo bonito en tu buzón.</p>
+          <p class="sub">Hoy casi todo llega en una pantalla. Yo quiero mandarte algo que se pueda tocar: una carta escrita en papel, que llegue con el cartero y te haga abrir el buzón con ilusión, como en los viejos tiempos.</p>
+          <p class="sub" style="margin-top:12px">Cada estación, una carta nueva con su propio tema. Y dentro, algo pintado a mano por mí: una lámina o un objeto de papelería de los que se usan de verdad. Para guardar, para colgar o para tener siempre en tu mesa.</p>
+          <p class="sub" style="margin-top:12px">Es gratis, de momento. Solo necesito saber dónde mandártela.</p>
+          <div class="seasons"><span class="chip">Primavera</span><span class="chip">Verano</span><span class="chip">Otoño</span><span class="chip">Invierno</span></div>
+        </div>
+        <form id="cartaForm" novalidate>
+          <h3>¿Dónde te la mando?</h3>
+          <label for="c-nombre">Nombre completo<input id="c-nombre" name="nombre" autocomplete="name" required></label>
+          <label for="c-dir">Dirección (calle, número, piso)<input id="c-dir" name="direccion" autocomplete="street-address" required></label>
+          <div class="three">
+            <label for="c-cp">Código postal<input id="c-cp" name="cp" inputmode="numeric" autocomplete="postal-code" required></label>
+            <label for="c-ciudad">Ciudad<input id="c-ciudad" name="ciudad" autocomplete="address-level2" required></label>
+          </div>
+          <div class="two">
+            <label for="c-prov">Provincia<input id="c-prov" name="provincia" autocomplete="address-level1" required></label>
+            <label for="c-pais">País<input id="c-pais" name="pais" value="España" autocomplete="country-name" required></label>
+          </div>
+          <label class="check" for="c-ok"><input id="c-ok" name="ok" type="checkbox" required><span>Quiero recibir La Carta Verde y acepto que uses mis datos para enviármela, según la <a href="privacidad.html">política de privacidad</a>.</span></label>
+          <button class="btn" type="submit">Quiero mi carta</button>
+          <p class="fine" id="cartaFine">Se abre tu WhatsApp con el mensaje preparado y solo tienes que enviarlo. <b>Para darte de baja, escríbeme por WhatsApp</b> al +34 628 59 35 94 cuando quieras y dejo de enviártela.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="presupuesto" style="padding-top:0">
+    <div class="wrap">
+      <div class="calc">
+        <div>
+          <p class="eyebrow">Presupuesto</p>
+          <h2>¿Cuánto costaría tu tatuaje?</h2>
+          <p class="sub">Usa mi calculadora para tener una idea orientativa según tamaño, zona y estilo. El precio final lo cerramos juntas en la consulta.</p>
+        </div>
+        <a class="btn sage" href="https://naiara22tattoo.github.io/calculadora-tattoo" target="_blank" rel="noopener">Abrir la calculadora →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="cita" style="padding-top:0">
+    <div class="wrap book">
+      <div>
+        <p class="eyebrow">Reserva</p>
+        <h2>Cuéntame tu idea</h2>
+        <p class="sub">¿Ya tienes una idea del precio con la calculadora? Rellena esto y se abrirá WhatsApp con el mensaje ya escrito, solo tienes que enviarlo. Ahí también puedes adjuntar tus fotos de referencia.</p>
+      </div>
+      <form id="form" novalidate>
+        <label>Tu nombre<input name="nombre" autocomplete="given-name" required></label>
+        <div class="two">
+          <label>Estilo
+            <select name="estilo">
+              <option>Fine line</option><option>Realismo</option><option>Black &amp; grey</option><option>Floral</option><option>Ornamental</option><option>Lettering</option><option>Retoque</option><option>Aún no lo sé</option>
+            </select>
+          </label>
+          <label>Zona del cuerpo<input name="zona" placeholder="Ej. antebrazo, gemelo…" required></label>
+        </div>
+        <div class="two">
+          <label>Tamaño aproximado
+            <select name="tamano">
+              <option>Pequeño (menos de 5 cm)</option><option>S (5–10 cm)</option><option>M (10–20 cm)</option><option>L (20–30 cm)</option><option>Manga o pieza grande</option><option>No lo sé</option>
+            </select>
+          </label>
+          <label>Cuándo te vendría bien<input name="cuando" placeholder="Ej. enero, tardes…"></label>
+        </div>
+        <label>Tu idea<textarea name="idea" placeholder="Cuéntame qué tienes en mente"></textarea></label>
+        <button class="btn" type="submit">Enviar por WhatsApp</button>
+        <p class="fine">Se abre tu WhatsApp con el mensaje preparado. No guardamos ningún dato en esta web.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="libro" style="padding-top:0">
+    <div class="wrap">
+      <div class="libro">
+        <img loading="lazy" src="img/libro.jpg" alt="El libro Antes del primer tatuaje sobre una mesa de madera, junto a un café y una planta">
+        <div>
+          <p class="eyebrow">Para quien quiere empezar a tatuar</p>
+          <h2>Antes del primer tatuaje</h2>
+          <p class="sub">Un manual claro para quien se está planteando tatuar y se ha encontrado con información confusa. Con esquemas y una checklist por capítulo, y con lo que casi nadie cuenta: higiene y legalidad, material, la piel, el dibujo y los primeros pasos.</p>
+          <a class="btn ghost" href="https://www.amazon.es/dp/B0HWTJQ17L" target="_blank" rel="noopener">Verlo en Amazon →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Contacto</p>
+      <h2>Ven a vernos</h2>
+      <div class="info">
+        <div>
+          <h3>Estudio</h3>
+          <p>Calle Ramón Vicente Serrano, 5<br>Elche (Alicante)</p>
+          <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Calle+Ram%C3%B3n+Vicente+Serrano+5+Elche" target="_blank" rel="noopener">Cómo llegar →</a></p>
+        </div>
+        <div>
+          <h3>Horario</h3>
+          <table>
+            <tr><td>Martes a viernes</td><td>10:00–13:30</td></tr>
+            <tr><td></td><td>17:00–20:30</td></tr>
+            <tr><td>Sábados</td><td>10:00–13:30</td></tr>
+          </table>
+          <p style="margin-top:8px;font-size:14px">Solo con cita previa.</p>
+        </div>
+        <div>
+          <h3>Escríbeme</h3>
+          <p><a href="https://wa.me/34628593594" target="_blank" rel="noopener">WhatsApp +34 628 59 35 94</a></p>
+          <p style="margin-top:6px"><a href="https://www.instagram.com/veintidos.tattoostudio" target="_blank" rel="noopener">@veintidos.tattoostudio</a></p>
+          <p style="margin-top:2px"><a href="https://www.instagram.com/naiaramartinez.tattoo" target="_blank" rel="noopener">@naiaramartinez.tattoo</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">veintidós</span>
+    Tattoo Studio · Elche · © <span id="y"></span><br><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad y cookies</a>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/34628593594" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.18 1.6 6L4 29l8.17-1.57a12 12 0 0 0 3.87.64C22.67 28.07 28 22.67 28 16.04 28 9.4 22.67 3 16.04 3zm0 22.04c-1.2 0-2.38-.3-3.42-.87l-.5-.28-4.85.93.98-4.72-.3-.52a9.9 9.9 0 0 1-1.5-5.2c0-5.5 4.5-10 10.04-10 5.5 0 10 4.5 10 10s-4.5 10.66-10.45 10.66zm5.5-7.5c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.96 1.2-.18.2-.35.22-.65.07-.3-.15-1.28-.47-2.43-1.5-.9-.8-1.5-1.8-1.68-2.1-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.64-.93-2.25-.24-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.5 1.7.62.72.23 1.37.2 1.88.12.58-.08 1.8-.74 2.05-1.45.25-.7.25-1.3.18-1.43-.08-.12-.28-.2-.58-.35z"/></svg>
+</a>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+
+// "Abierto ahora" según el horario de Madrid
+(function(){
+  try{
+    var p = new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var g = function(t){return p.find(function(x){return x.type===t}).value};
+    var d = g('weekday').toLowerCase().replace('.','');           // lun, mar, mié, jue, vie, sáb, dom
+    var mins = parseInt(g('hour'),10)*60 + parseInt(g('minute'),10);
+    var wk = ['mar','mié','jue','vie'].indexOf(d) > -1;
+    var open = (wk && ((mins>=600&&mins<810)||(mins>=1020&&mins<1230))) || (d==='sáb' && mins>=600 && mins<810);
+    if(open){
+      document.getElementById('dot').classList.add('open');
+      document.getElementById('statusText').textContent = 'Abierto ahora · solo con cita previa';
+    }
+  }catch(e){}
+})();
+
+// Formulario -> WhatsApp con el mensaje preparado
+document.getElementById('form').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target, v = function(n){return (f.elements[n].value||'').trim()};
+  if(!v('nombre') || !v('zona')){ (v('nombre')?f.elements['zona']:f.elements['nombre']).focus(); return; }
+  var t = '¡Hola Naiara! Soy ' + v('nombre') + ' y quiero pedir cita.\n\n' +
+    '• Estilo: ' + v('estilo') + '\n' +
+    '• Zona: ' + v('zona') + '\n' +
+    '• Tamaño: ' + v('tamano') + '\n' +
+    (v('cuando') ? '• Cuándo me vendría bien: ' + v('cuando') + '\n' : '') +
+    (v('idea') ? '\nMi idea: ' + v('idea') + '\n' : '') +
+    '\nTe paso las referencias por aquí.';
+  window.open('https://wa.me/34628593594?text=' + encodeURIComponent(t), '_blank');
+});
+
+// La Carta Verde -> WhatsApp con la dirección preparada
+document.getElementById('cartaForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target, v = function(n){return (f.elements[n].value||'').trim()};
+  var need = ['nombre','direccion','cp','ciudad','provincia','pais'];
+  for (var i=0;i<need.length;i++){ if(!v(need[i])){ f.elements[need[i]].focus(); return; } }
+  if(!f.elements['ok'].checked){ f.elements['ok'].focus(); document.getElementById('cartaFine').textContent='Marca la casilla para poder enviarte la carta.'; return; }
+  var t = '¡Hola Naiara! Quiero recibir La Carta Verde.\n\n' +
+    '• Nombre: ' + v('nombre') + '\n' +
+    '• Dirección: ' + v('direccion') + '\n' +
+    '• Código postal: ' + v('cp') + '\n' +
+    '• Ciudad: ' + v('ciudad') + '\n' +
+    '• Provincia: ' + v('provincia') + '\n' +
+    '• País: ' + v('pais') + '\n\n' +
+    'Acepto que uses mis datos para enviarme la carta.';
+  window.open('https://wa.me/34628593594?text=' + encodeURIComponent(t), '_blank');
+});
+</script>
+</body>
+</html>
